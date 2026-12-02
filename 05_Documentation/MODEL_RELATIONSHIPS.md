@@ -1,6 +1,6 @@
-# Relationships declared in the included semantic model
+# Historical semantic model relationship inventory
 
-28 relationships found in `relationships.tmdl`. These are model definitions, not a runtime validation of filter behavior.
+28 relationships are recorded in the historical model inventory. The original `relationships.tmdl` is not included in this repository; the list is a reference for inspecting the PBIX, not independent evidence of its current model or filter behaviour.
 
 - `DimOrder.CustomerID` → `DimCustomer.CustomerID`
 - `FactSales.CustomerID` → `DimCustomer.CustomerID`

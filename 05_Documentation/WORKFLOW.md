@@ -12,4 +12,4 @@
 
 **6. Presentation** — eight themed report pages with shared Year, Segment and DepartmentName slicers. The eight screenshots are static previews, not proof of slicer interactivity; no PDF export is currently included.
 
-**7. QA** — validate each KPI under at least one segment, year and department filter; check totals, double counting, time coverage and presentation readability.
+**7. QA** — run `python3 scripts/validate_case.py` from the repository root to reconcile the CSV data against the published baseline. The same check runs in GitHub Actions. Separately, validate each KPI under at least one segment, year and department filter; check totals, double counting, time coverage and presentation readability.

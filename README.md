@@ -16,6 +16,8 @@
 
 ---
 
+[![Commercial data quality](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/actions/workflows/data-quality.yml/badge.svg)](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/actions/workflows/data-quality.yml)
+
 ## Project overview
 
 I worked in business development and marketing analytics at **Mr.Doors** from June 2019 to January 2022. My work involved commercial reporting, performance analysis and supporting decisions across sales and marketing activities.
@@ -126,7 +128,7 @@ Eight themed dashboard pages provide:
 
 ### 6. Quality assurance
 
-SQL checks and validation outputs support reconciliation of key totals. Interactive behavior, filtered totals and local refresh can be tested in Power BI Desktop.
+SQL checks and validation outputs support reconciliation of key totals. The [automated CSV reconciliation](scripts/validate_case.py) checks row counts, primary keys, foreign keys, financial totals and invoice-level payments against the recorded QA baseline without displaying personal identifiers. Run `python3 scripts/validate_case.py` from the repository root or inspect [GitHub Actions](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/actions/workflows/data-quality.yml). Interactive behavior, filtered totals and local refresh can be tested in Power BI Desktop.
 
 SQL scripts document analysis and validation. Power BI source connections can be inspected in Power Query.
 

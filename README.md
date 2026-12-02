@@ -1,4 +1,3 @@
-
 # Mr.Doors | Commercial Intelligence & Business Performance
 
 ### Sales 路 Finance 路 Customer Intelligence 路 Marketing 路 Telemarketing 路 Operations 路 Tenders
@@ -25,6 +24,8 @@ In 2026, I developed an integrated **eight-page Power BI report** for the 2020鈥
 
 The project demonstrates my approach to SQL analysis, data modeling, KPI development and interactive business reporting.
 
+**Data provenance:** the reporting period refers to the packaged portfolio case. The origin of the case records, their synthetic or anonymized status, and redistribution permission have not been independently confirmed. The repository should not be interpreted as an official company report. Review the customer aliases, agent names and commercial records before sharing or reusing the dataset.
+
 ## Dashboard gallery
 
 Each screenshot links to its full-size version. The screenshots are static previews; the Power BI file is the interactive report.
@@ -33,7 +34,7 @@ Each screenshot links to its full-size version. The screenshots are static previ
 
 A consolidated view of revenue, gross profit, margin, invoice volume, customer base and performance against budget, with comparisons across time, regions, departments and customer segments.
 
-[![Executive Overview](04_Dashboards/01_Executive_Overview.png)](04_Dashboards/01_Executive_Overview.png)
+[Open full-size executive overview](04_Dashboards/01_Executive_Overview.png)
 
 ### 02 | Sales Performance
 
@@ -90,7 +91,7 @@ Tender bid value by status and region, alongside commercial performance indicato
 
 ## Data and analytical workflow
 
-The repository contains **19 analytical tables** covering customers, products, orders, sales, invoicing, budgets, expenses, payments, campaigns, leads, calls, deliveries and tenders.
+The repository contains **19 analytical tables (16,106 rows according to the build record)** covering customers, products, orders, sales, invoicing, budgets, expenses, payments, campaigns, leads, calls, deliveries and tenders.
 
 ### 1. Reporting requirements
 
@@ -208,7 +209,7 @@ Open the SQLite database using a compatible tool such as DBeaver and review the 
 
 **4. Open the Power BI report**
 
-Download the working `.pbix` file from [03_PowerBI](03_PowerBI/) and open it in Power BI Desktop on Windows.
+Download [the PBIX report](03_PowerBI/MrDoors_Analytics_2020_2021.pbix) and open it in Power BI Desktop on Windows. The repository does not include a native PBIP source project.
 
 Update local CSV source paths if prompted, refresh the model and explore the interactive filters.
 
@@ -246,4 +247,3 @@ Business Intelligence & Data Analytics
 ---
 
 *Dashboard development and portfolio presentation by Anton Shuleshov.*
-

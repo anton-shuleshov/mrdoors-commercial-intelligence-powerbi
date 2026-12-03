@@ -26,7 +26,7 @@ In 2026, I developed an integrated **eight-page Power BI report** for the 2020â€
 
 The project demonstrates my approach to SQL analysis, data modeling, KPI development and interactive business reporting.
 
-**Data provenance:** the reporting period refers to the packaged portfolio case. The origin of the case records, their synthetic or anonymized status, and redistribution permission have not been independently confirmed. The repository should not be interpreted as an official company report. Review the customer aliases, agent names and commercial records before sharing or reusing the dataset.
+**Data provenance:** the reporting period refers to the packaged portfolio case. The author confirms ownership of the supplied commercial data and permission to publish them. The repository is a portfolio case, not an official company report. The synthetic or anonymized status of individual records has not been independently verified; any real personal identifiers require separate privacy review.
 
 ## Dashboard gallery
 

@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anton_Shuleshov-0A66C2?logo=linkedin)](https://www.linkedin.com/in/antonshuleshov/)
 [![Power BI](https://img.shields.io/badge/Power_BI-8_Dashboards-F2C811?logo=powerbi&logoColor=black)](03_PowerBI/)
 
-[**View dashboards**](#dashboard-gallery) · [**Power BI files**](03_PowerBI/) · [**SQL queries**](02_SQL/) · [**Data dictionary**](05_Documentation/) · [**Validation**](06_Validation/)
+[**View dashboards**](#dashboard-gallery) · [**Download Power BI (.pbix)**](03_PowerBI/MrDoors_Analytics_2020_2021.pbix) · [BI source references](03_PowerBI/) · [**SQL queries**](02_SQL/) · [**Data dictionary**](05_Documentation/) · [**Validation**](06_Validation/)
 
 [![Executive Overview dashboard](04_Dashboards/01_Executive_Overview.png)](04_Dashboards/01_Executive_Overview.png)
 
@@ -253,3 +253,8 @@ Business Intelligence & Data Analytics
 ## Source languages
 
 The [DAX measure reference in source format](03_PowerBI/measures.dax) contains the same 28 formulas as the Markdown reference; it is not an independent extraction from the PBIX. SQL queries and Python data checks are also available as text.
+
+
+## Maintenance and verification
+
+The owner reported opening the existing Power BI report successfully during the 3 December 2026 review. The [commercial reconciliation run](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/actions/runs/47109834403) passed. This validates the prepared case data and reference financial totals; it is not an independent execution of every embedded DAX measure or an affirmation of personal-data redistribution rights. Historical data, financial calculations and the saved PBIX remain unchanged.

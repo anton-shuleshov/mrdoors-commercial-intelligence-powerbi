@@ -1,0 +1,3 @@
+# Include authored analytical queries and extracted measure reference.
+*.sql linguist-language=SQL linguist-detectable=true
+*.dax linguist-language=DAX linguist-detectable=true

@@ -249,3 +249,7 @@ Business Intelligence & Data Analytics
 ---
 
 *Dashboard development and portfolio presentation by Anton Shuleshov.*
+
+## Source languages
+
+The [DAX measure reference in source format](03_PowerBI/measures.dax) contains the same 28 formulas as the Markdown reference; it is not an independent extraction from the PBIX. SQL queries and Python data checks are also available as text.
